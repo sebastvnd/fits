@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <title>fits</title>
+        <script>
+            // GitHub Pages serves this file for any unknown path. Send the visitor to the app with
+            // the path in the query string; the app restores the address and opens the page.
+            var base = '/fits/';
+            var rest =
+                location.pathname.indexOf(base) === 0
+                    ? location.pathname.slice(base.length)
+                    : location.pathname.replace(/^\//, '');
+            location.replace(base + '?p=' + encodeURIComponent('/' + rest + location.search + location.hash));
+        </script>
+    </head>
+    <body></body>
+</html>
